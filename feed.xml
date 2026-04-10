@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Martin's Audio Library</title>
+    <link>https://stereomission.github.io/personal-podcast-feed/</link>
+    <language>es</language>
+    <description>Charlas y videos convertidos a audio para escuchar mientras camino.</description>
+    <itunes:author>Martin Anazco</itunes:author>
+    <itunes:category text="Education"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:image href="https://stereomission.github.io/personal-podcast-feed/cover.jpg"/>
+    <!-- Episodes will be added here -->
+  </channel>
+</rss>
